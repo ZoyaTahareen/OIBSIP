@@ -2,7 +2,7 @@
 
 Network reconnaissance is a core phase of cybersecurity assessment that focuses on verifying host reachability, enumerating open ports, identifying running services and versions, and observing operating system responses.
 
-This task demonstrates practical network scanning and enumeration using **Nmap 7.98** on **Kali Linux** (`kali@kali`) against target host `192.168.11.1`, saving normal scan reports to `task1_results.txt`.
+This task demonstrates practical network scanning and enumeration using **Nmap 7.99** on **Kali Linux** (`kali@kali`) against target host `192.168.11.1`, saving normal scan reports to `task1_results.txt`.
 
 ---
 
